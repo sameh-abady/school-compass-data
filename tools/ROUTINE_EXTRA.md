@@ -127,3 +127,17 @@ books (renewal), update that event's date.
   reorder or delete them, and do not count them when checking that next week's three tests exist.
 - `D.study.hard` is a hand-kept list of words the child misspells on her papers. Only append to it (a word she
   misspells on a new emailed paper); never remove words.
+
+## I. Fix-it plan pools (`D.study.rx`)
+`D.study.rx` feeds the daily 10-minute session: `voc` (vocabulary word in a NEW sentence), `read` (short paragraph with a
+main-idea question and a detail question), `sac` (Sacraments review), `write` (weekly writing prompts).
+- APPEND ONLY. Never edit, reorder or delete an item, and never reuse an `id` (the child's progress is stored by id).
+- When a new reading-unit vocabulary list arrives (newsletter or emailed paper), append one `voc` item per new word:
+  `{id:"v31", w:"word", q:"A new sentence that uses the word. Word means —", o:[4 options], a:<index>, why:"one line"}`.
+  The sentence must NOT be the one from the school paper.
+- Once a week (Monday run) append two `read` items if the pool has fewer than 40:
+  `{id:"r11", p:"4–5 simple sentences, grade 3, original", q:[{q:"What is this paragraph mostly about?", o:[4], a, why},
+  {q:"<detail question answered by one sentence>", o:[4], a, why:"quote or point to that sentence"}]}`.
+- Do not touch `sac` or `write` unless a new religion unit test is announced; then append review questions for that unit
+  with new ids (`s15`…), facts only, one clearly right option.
+- Words the child misspells on a new emailed paper still go to `D.study.hard` (section H); the session picks them up.
