@@ -144,3 +144,6 @@ main-idea question and a detail question), `sac` (Sacraments review), `write` (w
 
 ## J. Family password (do not touch)
 The page holds one element `<script id="sc-key" type="text/plain">…</script>` just before the data JSON. Never remove, move, edit, print or quote it. `tools/publish_data.py` reads the password from it, so the value written in the command of step 7d is ignored — keep running the command exactly as written. If the element is ever missing from the page you read, do NOT publish data; say so in the summary.
+
+## K. Teacher names are hand-kept
+`kids.s.teachers`, `kids.n.teachers`, the two "teachers" rows in `contacts` and the Pre-K row in `activities.n` are maintained by hand. Never change them, and never copy teacher names or addresses from the routine prompt into the data; use only what the page already holds.
